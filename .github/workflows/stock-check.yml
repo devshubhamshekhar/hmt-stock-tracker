@@ -1,7 +1,7 @@
 name: Hourly stock check and Pages update
 on:
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '30 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
