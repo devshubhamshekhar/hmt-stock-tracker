@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-31T02:52:12.053728+00:00",
+  "updated_at": "2026-12-31T11:21:39.280005+00:00",
   "sources": {
     "hmtwatches.in": {
       "state": "ok",
-      "message": "133 men's listings inspected",
-      "checked_at": "2026-12-31T02:52:12.053728+00:00"
+      "message": "125 men's listings inspected",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00"
     },
     "hmtwatches.store": {
       "state": "error",
       "message": "RuntimeError: scan failed; previous results retained",
-      "checked_at": "2026-12-31T02:52:12.053728+00:00"
+      "checked_at": "2026-12-31T11:21:39.280005+00:00"
     }
   },
   "products": [
@@ -23,7 +23,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -37,7 +37,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -51,7 +51,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -65,7 +65,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -91,7 +91,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -105,7 +105,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -119,51 +119,51 @@
       "status": "in_stock",
       "evidence": "Product Add to Cart + positive listing quantity",
       "quantity": 12,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "in_stock"
     },
     {
       "id": "in:1178",
       "source": "hmtwatches.in",
-      "name": "HMT MEN'S GANDABERUNDA JGSL 01",
+      "name": "Hmt Mens Gandaberunda Jgsl 01",
       "price": 2499,
       "image": "https://hmtwatches.in/storage/app/public/image/all_images/1809261026534100.jpg",
       "url": "https://hmtwatches.in/product-1178-hmt-mens-gandaberunda-jgsl-01",
-      "status": "in_stock",
-      "evidence": "Product Add to Cart + positive listing quantity",
-      "quantity": 12,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "status": "out_of_stock",
+      "evidence": "Coming Soon / Notify Me",
+      "quantity": null,
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
-      "last_known_status": "in_stock"
+      "last_known_status": "out_of_stock"
     },
     {
       "id": "in:1050",
       "source": "hmtwatches.in",
-      "name": "Hmt Himalaya Quartz Green Ips",
+      "name": "HMT HIMALAYA QUARTZ GREEN IPS",
       "price": 2699,
       "image": "https://hmtwatches.in/storage/app/public/image/all_images/2006252055407350.jpg",
       "url": "https://hmtwatches.in/product-1050-hmt-himalaya-quartz-green-ips",
-      "status": "out_of_stock",
-      "evidence": "Coming Soon / Notify Me",
-      "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "status": "in_stock",
+      "evidence": "Product Add to Cart + positive listing quantity",
+      "quantity": 12,
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
-      "last_known_status": "out_of_stock"
+      "last_known_status": "in_stock"
     },
     {
       "id": "in:1049",
       "source": "hmtwatches.in",
-      "name": "Hmt Himalaya Quartz Blue Ips",
+      "name": "HMT HIMALAYA QUARTZ BLUE IPS",
       "price": 2699,
       "image": "https://hmtwatches.in/storage/app/public/image/all_images/200625155542632.jpg",
       "url": "https://hmtwatches.in/product-1049-hmt-himalaya-quartz-blue-ips",
-      "status": "out_of_stock",
-      "evidence": "Coming Soon / Notify Me",
-      "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "status": "in_stock",
+      "evidence": "Product Add to Cart + positive listing quantity",
+      "quantity": 12,
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
-      "last_known_status": "out_of_stock"
+      "last_known_status": "in_stock"
     },
     {
       "id": "in:908",
@@ -175,7 +175,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -189,7 +189,7 @@
       "status": "in_stock",
       "evidence": "Product Add to Cart + positive listing quantity",
       "quantity": 12,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "in_stock"
     },
@@ -203,7 +203,7 @@
       "status": "in_stock",
       "evidence": "Product Add to Cart + positive listing quantity",
       "quantity": 12,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "in_stock"
     },
@@ -217,7 +217,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -231,7 +231,7 @@
       "status": "in_stock",
       "evidence": "Product Add to Cart + positive listing quantity",
       "quantity": 12,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "in_stock"
     },
@@ -245,7 +245,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -259,7 +259,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -273,7 +273,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -287,7 +287,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -301,7 +301,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -315,7 +315,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -329,7 +329,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -344,7 +344,7 @@
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
       "checked_at": "2026-12-31T02:52:12.053728+00:00",
-      "stale": false,
+      "stale": true,
       "last_known_status": "out_of_stock"
     },
     {
@@ -358,7 +358,7 @@
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
       "checked_at": "2026-12-31T02:52:12.053728+00:00",
-      "stale": false,
+      "stale": true,
       "last_known_status": "out_of_stock"
     },
     {
@@ -372,7 +372,7 @@
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
       "checked_at": "2026-12-31T02:52:12.053728+00:00",
-      "stale": false,
+      "stale": true,
       "last_known_status": "out_of_stock"
     },
     {
@@ -385,7 +385,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -399,7 +399,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -413,7 +413,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -427,7 +427,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -441,7 +441,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -455,7 +455,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -469,7 +469,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -483,7 +483,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -497,7 +497,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -511,23 +511,23 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
     {
       "id": "in:1244",
       "source": "hmtwatches.in",
-      "name": "HMT KANNADIGA GENTS JGSS 01",
+      "name": "Hmt Kannadiga Gents Jgss 01",
       "price": 3599,
       "image": "https://hmtwatches.in/storage/app/public/image/all_images/2311261141687905.jpg",
       "url": "https://hmtwatches.in/product-1244-hmt-kannadiga-gents-jgss-01",
-      "status": "in_stock",
-      "evidence": "Product Add to Cart + positive listing quantity",
-      "quantity": 12,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "status": "out_of_stock",
+      "evidence": "Coming Soon / Notify Me",
+      "quantity": null,
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
-      "last_known_status": "in_stock"
+      "last_known_status": "out_of_stock"
     },
     {
       "id": "in:1239",
@@ -539,7 +539,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -553,7 +553,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -567,7 +567,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -581,7 +581,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -595,7 +595,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -609,7 +609,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -623,7 +623,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -637,7 +637,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -651,7 +651,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -665,7 +665,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -679,7 +679,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -693,7 +693,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -707,7 +707,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -721,7 +721,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -735,7 +735,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -749,7 +749,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -763,7 +763,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -777,7 +777,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -791,7 +791,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -805,7 +805,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -819,23 +819,23 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
     {
       "id": "in:1205",
       "source": "hmtwatches.in",
-      "name": "HMT SANGAM MGSS 06 WHITE",
+      "name": "Hmt Sangam Mgss 06 White",
       "price": 3299,
       "image": "https://hmtwatches.in/storage/app/public/image/all_images/310826470137690.png",
       "url": "https://hmtwatches.in/product-1205-hmt-sangam-mgss-06-white",
-      "status": "in_stock",
-      "evidence": "Product Add to Cart + positive listing quantity",
-      "quantity": 12,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "status": "out_of_stock",
+      "evidence": "Coming Soon / Notify Me",
+      "quantity": null,
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
-      "last_known_status": "in_stock"
+      "last_known_status": "out_of_stock"
     },
     {
       "id": "in:1182",
@@ -847,7 +847,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -861,7 +861,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -875,7 +875,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -889,7 +889,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -903,7 +903,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -917,7 +917,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -931,7 +931,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -945,7 +945,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -959,7 +959,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -973,7 +973,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -987,7 +987,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1001,7 +1001,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1015,7 +1015,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1029,7 +1029,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1043,7 +1043,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1057,7 +1057,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1071,7 +1071,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1085,7 +1085,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1099,7 +1099,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1113,7 +1113,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1127,7 +1127,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1141,7 +1141,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1155,7 +1155,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1169,7 +1169,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1183,7 +1183,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1197,7 +1197,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1211,7 +1211,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1225,7 +1225,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1239,7 +1239,7 @@
       "status": "in_stock",
       "evidence": "Product Add to Cart + positive listing quantity",
       "quantity": 12,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "in_stock"
     },
@@ -1253,7 +1253,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1267,7 +1267,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1281,7 +1281,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1295,7 +1295,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1309,7 +1309,7 @@
       "status": "in_stock",
       "evidence": "Product Add to Cart + positive listing quantity",
       "quantity": 12,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "in_stock"
     },
@@ -1323,7 +1323,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1337,7 +1337,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1351,7 +1351,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1365,7 +1365,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1379,7 +1379,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1393,7 +1393,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1407,7 +1407,7 @@
       "status": "in_stock",
       "evidence": "Product Add to Cart + positive listing quantity",
       "quantity": 12,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "in_stock"
     },
@@ -1421,7 +1421,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1435,7 +1435,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1449,7 +1449,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1464,7 +1464,7 @@
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
       "checked_at": "2026-12-31T02:52:12.053728+00:00",
-      "stale": false,
+      "stale": true,
       "last_known_status": "out_of_stock"
     },
     {
@@ -1477,7 +1477,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1491,7 +1491,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1505,7 +1505,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1520,7 +1520,7 @@
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
       "checked_at": "2026-12-31T02:52:12.053728+00:00",
-      "stale": false,
+      "stale": true,
       "last_known_status": "out_of_stock"
     },
     {
@@ -1534,7 +1534,7 @@
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
       "checked_at": "2026-12-31T02:52:12.053728+00:00",
-      "stale": false,
+      "stale": true,
       "last_known_status": "out_of_stock"
     },
     {
@@ -1547,7 +1547,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1561,7 +1561,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1575,7 +1575,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1589,7 +1589,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1603,7 +1603,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1617,7 +1617,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1631,7 +1631,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1646,7 +1646,7 @@
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
       "checked_at": "2026-12-31T02:52:12.053728+00:00",
-      "stale": false,
+      "stale": true,
       "last_known_status": "out_of_stock"
     },
     {
@@ -1659,7 +1659,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1673,7 +1673,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1687,7 +1687,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1701,7 +1701,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1715,7 +1715,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1729,7 +1729,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1743,7 +1743,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1757,7 +1757,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1771,7 +1771,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1785,7 +1785,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1799,7 +1799,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1813,7 +1813,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1828,7 +1828,7 @@
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
       "checked_at": "2026-12-31T02:52:12.053728+00:00",
-      "stale": false,
+      "stale": true,
       "last_known_status": "out_of_stock"
     },
     {
@@ -1841,7 +1841,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     },
@@ -1855,7 +1855,7 @@
       "status": "in_stock",
       "evidence": "Product Add to Cart + positive listing quantity",
       "quantity": 12,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "in_stock"
     },
@@ -1869,7 +1869,7 @@
       "status": "in_stock",
       "evidence": "Product Add to Cart + positive listing quantity",
       "quantity": 12,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "in_stock"
     },
@@ -1883,7 +1883,7 @@
       "status": "out_of_stock",
       "evidence": "Coming Soon / Notify Me",
       "quantity": null,
-      "checked_at": "2026-12-31T02:52:12.053728+00:00",
+      "checked_at": "2026-12-31T11:21:39.280005+00:00",
       "stale": false,
       "last_known_status": "out_of_stock"
     }
@@ -2063,6 +2063,20 @@
       "source": "hmtwatches.in",
       "status": "in_stock",
       "at": "2026-12-30T15:31:40.060392+00:00"
+    },
+    {
+      "id": "in:1050",
+      "name": "HMT HIMALAYA QUARTZ GREEN IPS",
+      "source": "hmtwatches.in",
+      "status": "in_stock",
+      "at": "2026-12-31T11:21:39.280005+00:00"
+    },
+    {
+      "id": "in:1049",
+      "name": "HMT HIMALAYA QUARTZ BLUE IPS",
+      "source": "hmtwatches.in",
+      "status": "in_stock",
+      "at": "2026-12-31T11:21:39.280005+00:00"
     }
   ],
   "pending": []
